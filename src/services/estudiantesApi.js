@@ -1,6 +1,6 @@
 // Unico lugar donde vive la URL de la API.
 // En desarrollo apunta a Tomcat local. En produccion lee la variable de entorno.
-const BASE = import.meta.env.VITE_API_URL ?? 'http://localhost:8080/demo-web';
+const BASE = import.meta.env.VITE_API_URL ?? 'http://localhost:8080/mavenproject3';
 const URL_API = `${BASE}/api/estudiantes-bd`;
 
 export async function getEstudiantes() {
